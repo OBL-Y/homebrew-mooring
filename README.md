@@ -5,10 +5,18 @@
 ## Install
 
 ```bash
+brew tap obl-y/mooring
+```
+
+```bash
+brew trust obl-y/mooring
+```
+
+```bash
 brew install --cask obl-y/mooring/mooring
 ```
 
-If Homebrew says the tap isn't trusted, run `brew trust obl-y/mooring` and try again.
+Homebrew only loads casks from taps you've trusted, which is what `brew trust` does.
 
 Mooring isn't notarized by Apple yet, so the first time you open it, go to **System Settings › Privacy & Security** and click **Open Anyway**. Then allow Mooring under **Accessibility** so it can move windows.
 
