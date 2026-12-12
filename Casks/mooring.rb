@@ -1,6 +1,6 @@
 cask "mooring" do
-  version "0.1.0"
-  sha256 "398f1744d35ce98e67b9042b5eea78e6787b7a795d49492d47fc75264036afe6"
+  version "0.1.1"
+  sha256 "4dc13ddca8ebcc1d56e747e18a093460afeafaf6d1edbd47d80af3f3dd0587f2"
 
   url "https://github.com/OBL-Y/Mooring/releases/download/v#{version}/Mooring_#{version.sub(/-.*/, "")}_universal.dmg"
   name "Mooring"
